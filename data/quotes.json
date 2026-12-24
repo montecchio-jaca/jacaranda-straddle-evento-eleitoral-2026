@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-23T23:41:57.702858Z",
+  "generated_at_utc": "2026-12-24T18:37:26.624467Z",
   "source_note": "Snapshot indicativo. Yahoo Finance é a fonte primária server-side; o snapshot diário do universo é fallback.",
-  "universe_count": 1006,
+  "universe_count": 1008,
   "quotes": {
     "AALR3": {
       "symbol": "AALR3",
@@ -120,7 +120,7 @@
       "provider_symbol": "AFLT3.SA",
       "price": 7.01,
       "currency": "BRL",
-      "market_time_utc": "2026-12-23T20:45:46Z",
+      "market_time_utc": "2026-12-23T23:37:09Z",
       "previous_close": 6.7,
       "market_state": null
     },
@@ -551,6 +551,17 @@
       "currency": "BRL",
       "market_time_utc": "2026-12-23T21:05:47Z",
       "previous_close": 10.68,
+      "market_state": null
+    },
+    "ASRF11": {
+      "symbol": "ASRF11",
+      "name": "DAYCOVAL RETROFITS I FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+      "provider": "Yahoo Finance",
+      "provider_symbol": "ASRF11.SA",
+      "price": 12200.0,
+      "currency": "BRL",
+      "market_time_utc": "2026-12-23T19:23:35Z",
+      "previous_close": 12290.0,
       "market_state": null
     },
     "ATED3": {
@@ -2199,7 +2210,7 @@
       "provider_symbol": "CEEB3.SA",
       "price": 45.74,
       "currency": "BRL",
-      "market_time_utc": "2026-12-23T19:29:03Z",
+      "market_time_utc": "2026-12-23T23:37:23Z",
       "previous_close": 45.01,
       "market_state": null
     },
@@ -2210,7 +2221,7 @@
       "provider_symbol": "CEEB5.SA",
       "price": 36.6,
       "currency": "BRL",
-      "market_time_utc": "2026-12-23T21:06:00Z",
+      "market_time_utc": "2026-12-23T23:37:26Z",
       "previous_close": 36.1,
       "market_state": null
     },
@@ -3387,7 +3398,7 @@
       "provider_symbol": "EMAE4",
       "price": 41.99,
       "currency": "BRL",
-      "market_time_utc": "2026-12-23T17:53:35.617784Z",
+      "market_time_utc": "2026-12-24T17:42:41.075898Z",
       "previous_close": null,
       "market_state": null
     },
@@ -4856,7 +4867,7 @@
     },
     "HDOF11": {
       "symbol": "HDOF11",
-      "name": "HDOF11",
+      "name": "HEDGE PALADIN DESIGN OFFICES FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA",
       "provider": "Yahoo Finance",
       "provider_symbol": "HDOF11.SA",
       "price": 85.0,
@@ -5602,6 +5613,17 @@
       "previous_close": 9.2836,
       "market_state": null
     },
+    "IVCI11": {
+      "symbol": "IVCI11",
+      "name": "ICATU VANGUARDA CRÉDITO IMOBILIÁRIO FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
+      "provider": "Yahoo Finance",
+      "provider_symbol": "IVCI11.SA",
+      "price": 101.2,
+      "currency": "BRL",
+      "market_time_utc": "2026-12-23T20:13:00Z",
+      "previous_close": null,
+      "market_state": null
+    },
     "IVVB11": {
       "symbol": "IVVB11",
       "name": "ISHARES S&P 500 CLASSE DE ÍNDICE EM COTAS DE CLASSES DE ÍNDICE IE - RESPONSABILIDADE LIMITADA",
@@ -5785,7 +5807,7 @@
       "provider_symbol": "JSLG3.SA",
       "price": 6.15,
       "currency": "BRL",
-      "market_time_utc": "2026-12-23T21:04:00Z",
+      "market_time_utc": "2026-12-23T23:37:03Z",
       "previous_close": 5.93,
       "market_state": null
     },
@@ -5851,7 +5873,7 @@
       "provider_symbol": "KISU11",
       "price": 6.2,
       "currency": "BRL",
-      "market_time_utc": "2026-12-23T17:53:35.617784Z",
+      "market_time_utc": "2026-12-24T17:42:41.075898Z",
       "previous_close": null,
       "market_state": null
     },
@@ -6742,7 +6764,7 @@
       "provider_symbol": "MOVI3.SA",
       "price": 6.37,
       "currency": "BRL",
-      "market_time_utc": "2026-12-23T21:04:00Z",
+      "market_time_utc": "2026-12-23T23:37:16Z",
       "previous_close": 5.81,
       "market_state": null
     },
@@ -7138,7 +7160,7 @@
       "provider_symbol": "OFSA3.SA",
       "price": 27.0,
       "currency": "BRL",
-      "market_time_utc": "2026-12-23T21:00:00Z",
+      "market_time_utc": "2026-12-23T23:37:23Z",
       "previous_close": 25.61,
       "market_state": null
     },
@@ -7160,7 +7182,7 @@
       "provider_symbol": "ONCO11",
       "price": 0.1,
       "currency": "BRL",
-      "market_time_utc": "2026-12-23T17:53:35.617784Z",
+      "market_time_utc": "2026-12-24T17:42:41.075898Z",
       "previous_close": null,
       "market_state": null
     },
@@ -8304,7 +8326,7 @@
       "provider_symbol": "RBRR11",
       "price": 63.0,
       "currency": "BRL",
-      "market_time_utc": "2026-12-23T17:53:35.617784Z",
+      "market_time_utc": "2026-12-24T17:42:41.075898Z",
       "previous_close": null,
       "market_state": null
     },
@@ -8700,7 +8722,7 @@
       "provider_symbol": "RPRI11",
       "price": 68.0,
       "currency": "BRL",
-      "market_time_utc": "2026-12-23T17:53:35.617784Z",
+      "market_time_utc": "2026-12-24T17:42:41.075898Z",
       "previous_close": null,
       "market_state": null
     },
@@ -9250,7 +9272,7 @@
       "provider_symbol": "SNFF11",
       "price": 74.0,
       "currency": "BRL",
-      "market_time_utc": "2026-12-23T17:53:35.617784Z",
+      "market_time_utc": "2026-12-24T17:42:41.075898Z",
       "previous_close": null,
       "market_state": null
     },
@@ -9371,7 +9393,7 @@
       "provider_symbol": "SPUB11",
       "price": 55.92,
       "currency": "BRL",
-      "market_time_utc": "2026-12-23T17:53:35.617784Z",
+      "market_time_utc": "2026-12-24T17:42:41.075898Z",
       "previous_close": null,
       "market_state": null
     },
@@ -9382,7 +9404,7 @@
       "provider_symbol": "SPVT11",
       "price": 57.66,
       "currency": "BRL",
-      "market_time_utc": "2026-12-23T17:53:35.617784Z",
+      "market_time_utc": "2026-12-24T17:42:41.075898Z",
       "previous_close": null,
       "market_state": null
     },
@@ -10240,7 +10262,7 @@
       "provider_symbol": "VCJR11",
       "price": 63.0,
       "currency": "BRL",
-      "market_time_utc": "2026-12-23T17:53:35.617784Z",
+      "market_time_utc": "2026-12-24T17:42:41.075898Z",
       "previous_close": null,
       "market_state": null
     },
