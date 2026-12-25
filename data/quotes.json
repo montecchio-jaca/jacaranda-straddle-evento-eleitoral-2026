@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-24T18:37:26.624467Z",
+  "generated_at_utc": "2026-12-25T18:38:01.163019Z",
   "source_note": "Snapshot indicativo. Yahoo Finance é a fonte primária server-side; o snapshot diário do universo é fallback.",
   "universe_count": 1008,
   "quotes": {
@@ -1161,12 +1161,12 @@
     "BIMA11": {
       "symbol": "BIMA11",
       "name": "BB ETF IMA-B FUNDO DE ÍNDICE RESPONSABILIDADE LIMITADA",
-      "provider": "Yahoo Finance",
-      "provider_symbol": "BIMA11.SA",
+      "provider": "brapi.dev · universo",
+      "provider_symbol": "BIMA11",
       "price": 100.67,
       "currency": "BRL",
-      "market_time_utc": "2026-12-23T20:15:00Z",
-      "previous_close": 100.33,
+      "market_time_utc": "2026-12-25T17:43:32.860322Z",
+      "previous_close": null,
       "market_state": null
     },
     "BIME11": {
@@ -3398,7 +3398,7 @@
       "provider_symbol": "EMAE4",
       "price": 41.99,
       "currency": "BRL",
-      "market_time_utc": "2026-12-24T17:42:41.075898Z",
+      "market_time_utc": "2026-12-25T17:43:32.860322Z",
       "previous_close": null,
       "market_state": null
     },
@@ -5208,7 +5208,7 @@
     },
     "HYBR11": {
       "symbol": "HYBR11",
-      "name": "NU IBOXX HIGH YIELD HEDGE CARRY BRL CLASSE  DE ÍNDICE - RESPONSABILIDADE LIMITADA",
+      "name": "NU IBOXX HIGH YIELD HEDGE CARRY BRL CLASSE  DE ÍNDICE -RESPONSABILIDADE LIMITADA",
       "provider": "Yahoo Finance",
       "provider_symbol": "HYBR11.SA",
       "price": 56.72,
@@ -5873,7 +5873,7 @@
       "provider_symbol": "KISU11",
       "price": 6.2,
       "currency": "BRL",
-      "market_time_utc": "2026-12-24T17:42:41.075898Z",
+      "market_time_utc": "2026-12-25T17:43:32.860322Z",
       "previous_close": null,
       "market_state": null
     },
@@ -6913,7 +6913,7 @@
     },
     "NBOV11": {
       "symbol": "NBOV11",
-      "name": "NU IBOVESPA B3 BR+ CLASSE DE ÍNDICE - RESPONSABILIDADE LIMITADA",
+      "name": "NU IBOVESPA B3 BR+ CLASSE DE ÍNDICE-RESPONSABILIDADE LIMITADA",
       "provider": "Yahoo Finance",
       "provider_symbol": "NBOV11.SA",
       "price": 115.82,
@@ -6946,7 +6946,7 @@
     },
     "NDIV11": {
       "symbol": "NDIV11",
-      "name": "NU RENDA IBOV SMART DIVIDENDOS CLASSE DE  ÍNDICE - RESPONSABILIDADE LIMITADA",
+      "name": "NU RENDA IBOV SMART DIVIDENDOS CLASSE DE  ÍNDICE-RESPONSABILIDADE LIMITADA",
       "provider": "Yahoo Finance",
       "provider_symbol": "NDIV11.SA",
       "price": 110.81,
@@ -7034,7 +7034,7 @@
     },
     "NSDV11": {
       "symbol": "NSDV11",
-      "name": "NU IBOV SMART DIVIDENDOS CLASSE DE ÍNDICE - RESPONSABILIDADE LIMITADA",
+      "name": "NU IBOV SMART DIVIDENDOS CLASSE DE ÍNDICE-RESPONSABILIDADE LIMITADA",
       "provider": "Yahoo Finance",
       "provider_symbol": "NSDV11.SA",
       "price": 141.0,
@@ -7182,7 +7182,7 @@
       "provider_symbol": "ONCO11",
       "price": 0.1,
       "currency": "BRL",
-      "market_time_utc": "2026-12-24T17:42:41.075898Z",
+      "market_time_utc": "2026-12-25T17:43:32.860322Z",
       "previous_close": null,
       "market_state": null
     },
@@ -8228,7 +8228,7 @@
       "price": 73.3,
       "currency": "BRL",
       "market_time_utc": "2026-12-23T20:28:44Z",
-      "previous_close": 73.15,
+      "previous_close": 71.0,
       "market_state": null
     },
     "RBIR11": {
@@ -8326,7 +8326,7 @@
       "provider_symbol": "RBRR11",
       "price": 63.0,
       "currency": "BRL",
-      "market_time_utc": "2026-12-24T17:42:41.075898Z",
+      "market_time_utc": "2026-12-25T17:43:32.860322Z",
       "previous_close": null,
       "market_state": null
     },
@@ -8722,7 +8722,7 @@
       "provider_symbol": "RPRI11",
       "price": 68.0,
       "currency": "BRL",
-      "market_time_utc": "2026-12-24T17:42:41.075898Z",
+      "market_time_utc": "2026-12-25T17:43:32.860322Z",
       "previous_close": null,
       "market_state": null
     },
@@ -9272,7 +9272,7 @@
       "provider_symbol": "SNFF11",
       "price": 74.0,
       "currency": "BRL",
-      "market_time_utc": "2026-12-24T17:42:41.075898Z",
+      "market_time_utc": "2026-12-25T17:43:32.860322Z",
       "previous_close": null,
       "market_state": null
     },
@@ -9393,7 +9393,7 @@
       "provider_symbol": "SPUB11",
       "price": 55.92,
       "currency": "BRL",
-      "market_time_utc": "2026-12-24T17:42:41.075898Z",
+      "market_time_utc": "2026-12-25T17:43:32.860322Z",
       "previous_close": null,
       "market_state": null
     },
@@ -9404,7 +9404,7 @@
       "provider_symbol": "SPVT11",
       "price": 57.66,
       "currency": "BRL",
-      "market_time_utc": "2026-12-24T17:42:41.075898Z",
+      "market_time_utc": "2026-12-25T17:43:32.860322Z",
       "previous_close": null,
       "market_state": null
     },
@@ -10262,7 +10262,7 @@
       "provider_symbol": "VCJR11",
       "price": 63.0,
       "currency": "BRL",
-      "market_time_utc": "2026-12-24T17:42:41.075898Z",
+      "market_time_utc": "2026-12-25T17:43:32.860322Z",
       "previous_close": null,
       "market_state": null
     },
@@ -11093,6 +11093,7 @@
     }
   },
   "errors": {
+    "BIMA11": "Yahoo indisponível; usando snapshot do universo: HTTP Error 422: Unprocessable Entity",
     "EMAE4": "Yahoo indisponível; usando snapshot do universo: Yahoo sem preço válido",
     "KISU11": "Yahoo indisponível; usando snapshot do universo: HTTP Error 404: Not Found",
     "ONCO11": "Yahoo indisponível; usando snapshot do universo: HTTP Error 404: Not Found",
