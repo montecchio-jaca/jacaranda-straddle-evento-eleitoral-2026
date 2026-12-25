@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-24T17:42:41.075898Z",
+  "generated_at_utc": "2026-12-25T17:43:32.860322Z",
   "source": "brapi.dev /api/quote/list?type=stock|fund&subType=etf|fii",
   "scope": "Ações/units, ETFs e FIIs da B3; somente cotação spot, sem garantia de séries de opções.",
   "count": 1008,
@@ -823,7 +823,7 @@
       "close": 0.6,
       "change": 3.45,
       "volume": 322700,
-      "market_cap": 24006911,
+      "market_cap": 24008067,
       "yahoo": "AZTE3.SA"
     },
     {
@@ -2407,7 +2407,7 @@
       "close": 4.4,
       "change": 0,
       "volume": 500,
-      "market_cap": 20201376,
+      "market_cap": 58838471,
       "yahoo": "CEDO4.SA"
     },
     {
@@ -2671,7 +2671,7 @@
       "close": 29.2,
       "change": 4.29,
       "volume": 800,
-      "market_cap": 2581395581,
+      "market_cap": 2566190253,
       "yahoo": "COCE3.SA"
     },
     {
@@ -2683,7 +2683,7 @@
       "close": 32.26,
       "change": 0.03,
       "volume": 3000,
-      "market_cap": 2581395581,
+      "market_cap": 2566190253,
       "yahoo": "COCE5.SA"
     },
     {
@@ -2839,7 +2839,7 @@
       "close": 7,
       "change": -4.11,
       "volume": 2400,
-      "market_cap": 152371227,
+      "market_cap": 341317441,
       "yahoo": "CRPG5.SA"
     },
     {
@@ -2959,7 +2959,7 @@
       "close": 28.24,
       "change": 8.28,
       "volume": 100,
-      "market_cap": 157278458,
+      "market_cap": 192279800,
       "yahoo": "CTKA4.SA"
     },
     {
@@ -3691,7 +3691,7 @@
       "close": 33.5,
       "change": 0,
       "volume": 300,
-      "market_cap": 7200256765,
+      "market_cap": 6261233101,
       "yahoo": "EKTR4.SA"
     },
     {
@@ -3955,7 +3955,7 @@
       "close": 1.79,
       "change": 19.33,
       "volume": 100,
-      "market_cap": 9673255,
+      "market_cap": 17756755,
       "yahoo": "ESTR4.SA"
     },
     {
@@ -5005,7 +5005,7 @@
     {
       "symbol": "GPRE11",
       "name": "CLASSE DE COTAS DO GRÃO TEVA ITBR TESOURO PRÉ 2 ANOS FUNDO DE ÍNDICE - RESPONSABILIDADE LIMITADA",
-      "sector": null,
+      "sector": "Miscellaneous",
       "type": "fund",
       "subType": "etf",
       "close": 26.12,
@@ -5688,7 +5688,7 @@
     },
     {
       "symbol": "HYBR11",
-      "name": "NU IBOXX HIGH YIELD HEDGE CARRY BRL CLASSE  DE ÍNDICE - RESPONSABILIDADE LIMITADA",
+      "name": "NU IBOXX HIGH YIELD HEDGE CARRY BRL CLASSE  DE ÍNDICE -RESPONSABILIDADE LIMITADA",
       "sector": "Miscellaneous",
       "type": "fund",
       "subType": "etf",
@@ -7435,7 +7435,7 @@
       "close": 41.39,
       "change": 3.32,
       "volume": 300,
-      "market_cap": 701632130,
+      "market_cap": 495218176,
       "yahoo": "MTSA4.SA"
     },
     {
@@ -7548,7 +7548,7 @@
     },
     {
       "symbol": "NBOV11",
-      "name": "NU IBOVESPA B3 BR+ CLASSE DE ÍNDICE - RESPONSABILIDADE LIMITADA",
+      "name": "NU IBOVESPA B3 BR+ CLASSE DE ÍNDICE-RESPONSABILIDADE LIMITADA",
       "sector": "Miscellaneous",
       "type": "fund",
       "subType": "etf",
@@ -7584,7 +7584,7 @@
     },
     {
       "symbol": "NDIV11",
-      "name": "NU RENDA IBOV SMART DIVIDENDOS CLASSE DE  ÍNDICE - RESPONSABILIDADE LIMITADA",
+      "name": "NU RENDA IBOV SMART DIVIDENDOS CLASSE DE  ÍNDICE-RESPONSABILIDADE LIMITADA",
       "sector": "Miscellaneous",
       "type": "fund",
       "subType": "etf",
@@ -7680,7 +7680,7 @@
     },
     {
       "symbol": "NSDV11",
-      "name": "NU IBOV SMART DIVIDENDOS CLASSE DE ÍNDICE - RESPONSABILIDADE LIMITADA",
+      "name": "NU IBOV SMART DIVIDENDOS CLASSE DE ÍNDICE-RESPONSABILIDADE LIMITADA",
       "sector": "Miscellaneous",
       "type": "fund",
       "subType": "etf",
@@ -7747,7 +7747,7 @@
       "close": 2.75,
       "change": -4.51,
       "volume": 9200,
-      "market_cap": 38143558,
+      "market_cap": 36421798,
       "yahoo": "NUTR3.SA"
     },
     {
@@ -10147,7 +10147,7 @@
       "close": 2.16,
       "change": -0.46,
       "volume": 3100,
-      "market_cap": 20235236,
+      "market_cap": 37219345,
       "yahoo": "SNSY5.SA"
     },
     {
