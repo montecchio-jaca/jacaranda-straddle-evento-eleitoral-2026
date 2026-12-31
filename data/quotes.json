@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T00:36:26.391091Z",
+  "generated_at_utc": "2026-12-31T19:44:13.452970Z",
   "source_note": "Snapshot indicativo. Yahoo Finance é a fonte primária server-side; o snapshot diário do universo é fallback.",
   "universe_count": 1010,
   "quotes": {
@@ -1842,7 +1842,7 @@
     },
     "BTCI11": {
       "symbol": "BTCI11",
-      "name": "FII FUNDO",
+      "name": "FII BTG CRI",
       "provider": "Yahoo Finance",
       "provider_symbol": "BTCI11.SA",
       "price": 7.87,
@@ -3398,7 +3398,7 @@
       "provider_symbol": "EMAE4",
       "price": 41.99,
       "currency": "BRL",
-      "market_time_utc": "2026-12-30T18:26:20.096719Z",
+      "market_time_utc": "2026-12-31T18:43:16.727274Z",
       "previous_close": null,
       "market_state": null
     },
@@ -5627,12 +5627,12 @@
     "IVCI11": {
       "symbol": "IVCI11",
       "name": "FII IVCI",
-      "provider": "Yahoo Finance",
-      "provider_symbol": "IVCI11.SA",
+      "provider": "brapi.dev · universo",
+      "provider_symbol": "IVCI11",
       "price": 101.56,
       "currency": "BRL",
-      "market_time_utc": "2026-12-29T17:57:11Z",
-      "previous_close": 101.56,
+      "market_time_utc": "2026-12-31T18:43:16.727274Z",
+      "previous_close": null,
       "market_state": null
     },
     "IVVB11": {
@@ -5884,7 +5884,7 @@
       "provider_symbol": "KISU11",
       "price": 6.2,
       "currency": "BRL",
-      "market_time_utc": "2026-12-30T18:26:20.096719Z",
+      "market_time_utc": "2026-12-31T18:43:16.727274Z",
       "previous_close": null,
       "market_state": null
     },
@@ -7193,7 +7193,7 @@
       "provider_symbol": "ONCO11",
       "price": 0.1,
       "currency": "BRL",
-      "market_time_utc": "2026-12-30T18:26:20.096719Z",
+      "market_time_utc": "2026-12-31T18:43:16.727274Z",
       "previous_close": null,
       "market_state": null
     },
@@ -8239,7 +8239,7 @@
       "price": 73.51,
       "currency": "BRL",
       "market_time_utc": "2026-12-30T21:00:00Z",
-      "previous_close": 75.99,
+      "previous_close": 73.47,
       "market_state": null
     },
     "RBIR11": {
@@ -8337,7 +8337,7 @@
       "provider_symbol": "RBRR11",
       "price": 63.0,
       "currency": "BRL",
-      "market_time_utc": "2026-12-30T18:26:20.096719Z",
+      "market_time_utc": "2026-12-31T18:43:16.727274Z",
       "previous_close": null,
       "market_state": null
     },
@@ -8733,7 +8733,7 @@
       "provider_symbol": "RPRI11",
       "price": 68.0,
       "currency": "BRL",
-      "market_time_utc": "2026-12-30T18:26:20.096719Z",
+      "market_time_utc": "2026-12-31T18:43:16.727274Z",
       "previous_close": null,
       "market_state": null
     },
@@ -9283,7 +9283,7 @@
       "provider_symbol": "SNFF11",
       "price": 74.0,
       "currency": "BRL",
-      "market_time_utc": "2026-12-30T18:26:20.096719Z",
+      "market_time_utc": "2026-12-31T18:43:16.727274Z",
       "previous_close": null,
       "market_state": null
     },
@@ -9356,12 +9356,12 @@
     "SPBB11": {
       "symbol": "SPBB11",
       "name": "BB ETF SP",
-      "provider": "Yahoo Finance",
-      "provider_symbol": "SPBB11.SA",
+      "provider": "brapi.dev · universo",
+      "provider_symbol": "SPBB11",
       "price": 10.04,
       "currency": "BRL",
-      "market_time_utc": "2026-12-30T15:40:15Z",
-      "previous_close": 10.05,
+      "market_time_utc": "2026-12-31T18:43:16.727274Z",
+      "previous_close": null,
       "market_state": null
     },
     "SPBZ11": {
@@ -9404,7 +9404,7 @@
       "provider_symbol": "SPUB11",
       "price": 55.92,
       "currency": "BRL",
-      "market_time_utc": "2026-12-30T18:26:20.096719Z",
+      "market_time_utc": "2026-12-31T18:43:16.727274Z",
       "previous_close": null,
       "market_state": null
     },
@@ -9415,7 +9415,7 @@
       "provider_symbol": "SPVT11",
       "price": 57.66,
       "currency": "BRL",
-      "market_time_utc": "2026-12-30T18:26:20.096719Z",
+      "market_time_utc": "2026-12-31T18:43:16.727274Z",
       "previous_close": null,
       "market_state": null
     },
@@ -10284,7 +10284,7 @@
       "provider_symbol": "VCJR11",
       "price": 63.0,
       "currency": "BRL",
-      "market_time_utc": "2026-12-30T18:26:20.096719Z",
+      "market_time_utc": "2026-12-31T18:43:16.727274Z",
       "previous_close": null,
       "market_state": null
     },
@@ -11116,11 +11116,13 @@
   },
   "errors": {
     "EMAE4": "Yahoo indisponível; usando snapshot do universo: HTTP Error 404: Not Found",
+    "IVCI11": "Yahoo indisponível; usando snapshot do universo: HTTP Error 422: Unprocessable Entity",
     "KISU11": "Yahoo indisponível; usando snapshot do universo: HTTP Error 404: Not Found",
     "ONCO11": "Yahoo indisponível; usando snapshot do universo: HTTP Error 404: Not Found",
     "RBRR11": "Yahoo indisponível; usando snapshot do universo: Yahoo sem preço válido",
     "RPRI11": "Yahoo indisponível; usando snapshot do universo: Yahoo sem preço válido",
     "SNFF11": "Yahoo indisponível; usando snapshot do universo: HTTP Error 404: Not Found",
+    "SPBB11": "Yahoo indisponível; usando snapshot do universo: HTTP Error 422: Unprocessable Entity",
     "SPUB11": "Yahoo indisponível; usando snapshot do universo: Yahoo sem preço válido",
     "SPVT11": "Yahoo indisponível; usando snapshot do universo: Yahoo sem preço válido",
     "VCJR11": "Yahoo indisponível; usando snapshot do universo: Yahoo sem preço válido"
