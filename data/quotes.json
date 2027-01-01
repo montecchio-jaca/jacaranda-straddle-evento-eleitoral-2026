@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T19:44:13.452970Z",
+  "generated_at_utc": "2027-01-01T19:43:09.429267Z",
   "source_note": "Snapshot indicativo. Yahoo Finance é a fonte primária server-side; o snapshot diário do universo é fallback.",
   "universe_count": 1010,
   "quotes": {
@@ -3398,7 +3398,7 @@
       "provider_symbol": "EMAE4",
       "price": 41.99,
       "currency": "BRL",
-      "market_time_utc": "2026-12-31T18:43:16.727274Z",
+      "market_time_utc": "2027-01-01T18:51:19.753735Z",
       "previous_close": null,
       "market_state": null
     },
@@ -5631,7 +5631,7 @@
       "provider_symbol": "IVCI11",
       "price": 101.56,
       "currency": "BRL",
-      "market_time_utc": "2026-12-31T18:43:16.727274Z",
+      "market_time_utc": "2027-01-01T18:51:19.753735Z",
       "previous_close": null,
       "market_state": null
     },
@@ -5884,7 +5884,7 @@
       "provider_symbol": "KISU11",
       "price": 6.2,
       "currency": "BRL",
-      "market_time_utc": "2026-12-31T18:43:16.727274Z",
+      "market_time_utc": "2027-01-01T18:51:19.753735Z",
       "previous_close": null,
       "market_state": null
     },
@@ -7193,7 +7193,7 @@
       "provider_symbol": "ONCO11",
       "price": 0.1,
       "currency": "BRL",
-      "market_time_utc": "2026-12-31T18:43:16.727274Z",
+      "market_time_utc": "2027-01-01T18:51:19.753735Z",
       "previous_close": null,
       "market_state": null
     },
@@ -8337,7 +8337,7 @@
       "provider_symbol": "RBRR11",
       "price": 63.0,
       "currency": "BRL",
-      "market_time_utc": "2026-12-31T18:43:16.727274Z",
+      "market_time_utc": "2027-01-01T18:51:19.753735Z",
       "previous_close": null,
       "market_state": null
     },
@@ -8733,7 +8733,7 @@
       "provider_symbol": "RPRI11",
       "price": 68.0,
       "currency": "BRL",
-      "market_time_utc": "2026-12-31T18:43:16.727274Z",
+      "market_time_utc": "2027-01-01T18:51:19.753735Z",
       "previous_close": null,
       "market_state": null
     },
@@ -9283,7 +9283,7 @@
       "provider_symbol": "SNFF11",
       "price": 74.0,
       "currency": "BRL",
-      "market_time_utc": "2026-12-31T18:43:16.727274Z",
+      "market_time_utc": "2027-01-01T18:51:19.753735Z",
       "previous_close": null,
       "market_state": null
     },
@@ -9360,7 +9360,7 @@
       "provider_symbol": "SPBB11",
       "price": 10.04,
       "currency": "BRL",
-      "market_time_utc": "2026-12-31T18:43:16.727274Z",
+      "market_time_utc": "2027-01-01T18:51:19.753735Z",
       "previous_close": null,
       "market_state": null
     },
@@ -9404,7 +9404,7 @@
       "provider_symbol": "SPUB11",
       "price": 55.92,
       "currency": "BRL",
-      "market_time_utc": "2026-12-31T18:43:16.727274Z",
+      "market_time_utc": "2027-01-01T18:51:19.753735Z",
       "previous_close": null,
       "market_state": null
     },
@@ -9415,7 +9415,7 @@
       "provider_symbol": "SPVT11",
       "price": 57.66,
       "currency": "BRL",
-      "market_time_utc": "2026-12-31T18:43:16.727274Z",
+      "market_time_utc": "2027-01-01T18:51:19.753735Z",
       "previous_close": null,
       "market_state": null
     },
@@ -9509,7 +9509,7 @@
     },
     "STAY11": {
       "symbol": "STAY11",
-      "name": "STAY11",
+      "name": "FII STAY",
       "provider": "Yahoo Finance",
       "provider_symbol": "STAY11.SA",
       "price": 55.0,
@@ -10284,7 +10284,7 @@
       "provider_symbol": "VCJR11",
       "price": 63.0,
       "currency": "BRL",
-      "market_time_utc": "2026-12-31T18:43:16.727274Z",
+      "market_time_utc": "2027-01-01T18:51:19.753735Z",
       "previous_close": null,
       "market_state": null
     },
