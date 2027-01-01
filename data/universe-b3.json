@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T18:43:16.727274Z",
+  "generated_at_utc": "2027-01-01T18:51:19.753735Z",
   "source": "brapi.dev /api/quote/list?type=stock|fund&subType=etf|fii",
   "scope": "Ações/units, ETFs e FIIs da B3; somente cotação spot, sem garantia de séries de opções.",
   "count": 1010,
@@ -763,7 +763,7 @@
       "close": 49.4,
       "change": -0.54,
       "volume": 6972100,
-      "market_cap": 128579437173,
+      "market_cap": 126594064848,
       "yahoo": "AXIA3.SA"
     },
     {
@@ -2407,7 +2407,7 @@
       "close": 4.5,
       "change": 0.22,
       "volume": 2000,
-      "market_cap": 20744807,
+      "market_cap": 59267761,
       "yahoo": "CEDO4.SA"
     },
     {
@@ -2671,7 +2671,7 @@
       "close": 34.5,
       "change": -1.4,
       "volume": 100,
-      "market_cap": 2973351010,
+      "market_cap": 2958145682,
       "yahoo": "COCE3.SA"
     },
     {
@@ -2683,7 +2683,7 @@
       "close": 35.75,
       "change": 0,
       "volume": 13400,
-      "market_cap": 2973351010,
+      "market_cap": 2958145682,
       "yahoo": "COCE5.SA"
     },
     {
@@ -2839,7 +2839,7 @@
       "close": 6.9,
       "change": 0.73,
       "volume": 3800,
-      "market_cap": 151137004,
+      "market_cap": 340083219,
       "yahoo": "CRPG5.SA"
     },
     {
@@ -3955,7 +3955,7 @@
       "close": 1.79,
       "change": 19.33,
       "volume": 100,
-      "market_cap": 9673255,
+      "market_cap": 17756755,
       "yahoo": "ESTR4.SA"
     },
     {
@@ -7447,7 +7447,7 @@
       "close": 40.97,
       "change": -1.61,
       "volume": 2300,
-      "market_cap": 699855677,
+      "market_cap": 493441724,
       "yahoo": "MTSA4.SA"
     },
     {
@@ -7759,7 +7759,7 @@
       "close": 2.71,
       "change": -3.9,
       "volume": 4700,
-      "market_cap": 37348898,
+      "market_cap": 35892027,
       "yahoo": "NUTR3.SA"
     },
     {
@@ -10159,7 +10159,7 @@
       "close": 2.18,
       "change": 0,
       "volume": 300,
-      "market_cap": 20336406,
+      "market_cap": 37320515,
       "yahoo": "SNSY5.SA"
     },
     {
@@ -10380,7 +10380,7 @@
     },
     {
       "symbol": "STAY11",
-      "name": "STAY11",
+      "name": "FII STAY",
       "sector": "Miscellaneous",
       "type": "fund",
       "subType": "fii",
